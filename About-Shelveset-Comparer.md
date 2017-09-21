@@ -1,0 +1,3 @@
+Shelveset Comparer is a Visual Studio extension that allows comparing two shelvesets. First introduced in Visual Studio 2012, the extension is now available for Visual Studio 2013, Visual Studio 2015 and Visual Studio 2017. Once, installed it gets added as a navigation button on Team Explorer. Click on it and you will see all your shelvesets. You can select any two shelvesets and click on the compare button to compare items. 
+
+The project is open for contributions. If you like to contribute, please do drop me an email
